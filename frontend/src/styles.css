@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 20px; background:#f6f8fa; }
+.container { max-width: 1100px; margin: 0 auto; }
+.grid { display:flex; gap:20px; }
+.col { flex:1; }
+textarea { font-family: inherit; padding:8px; }
+button { margin-top:8px; padding:8px 12px; }
+.card { background: white; padding:12px; margin-top:12px; border-radius:6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+pre { background:#f4f6f8; padding:8px; border-radius:4px; overflow:auto; }
